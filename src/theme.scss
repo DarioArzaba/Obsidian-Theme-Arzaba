@@ -1,0 +1,56 @@
+/*
+@settings
+name: Arzaba Theme
+id: arzaba-theme-settings
+settings:
+  -
+    id: arzaba-sub-theme
+    title: 🖼️ Select a Design
+    type: class-select
+    allowEmpty: false
+    default: ''
+    options:
+			-
+					label: 🖌️ Default
+					value: arzaba-default
+			-
+					label: 💕 Ivy
+					value: arzaba-ivy
+			-
+					label: 📄 Wiki
+					value: arzaba-wiki
+			-
+					label: ⚪ Black And White
+					value: arzaba-black-and-white
+			-
+					label: 🤖 Future
+					value: arzaba-future
+			-
+					label: 📼 Retro
+					value: arzaba-retro
+			-
+					label: 🏺 Past
+					value: arzaba-past
+  -
+    id: arzaba-font-override
+    title: 🔍 Large Font Sizes
+    description: Optional larger text sizes tuned for each design. Useful on mobile, high resolution screens or for extra readability. Overrides your Obsidian font size while enabled.
+    type: class-toggle
+    default: false
+    value: arzaba-font-override
+
+*/
+
+// Entry point. Build with `npm run build` -> ../theme.css
+// The @settings comment above must stay first in the output (Style Settings reads it).
+// Partials are emitted in the order listed here; keep it, the cascade depends on it.
+
+@use "base";
+@use "designs/ivy";
+@use "designs/wiki";
+@use "designs/black-and-white";
+@use "designs/future";
+@use "designs/retro";
+@use "designs/past";
+@use "components";
+@use "fonts";

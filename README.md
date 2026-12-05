@@ -1,4 +1,4 @@
-<img width="1079" height="591" alt="Untitled design" src="https://github.com/user-attachments/assets/467b023f-2f29-459d-87c4-ece538d55766" />
+<img alt="Untitled design" src="https://github.com/user-attachments/assets/467b023f-2f29-459d-87c4-ece538d55766" />
 
 <h1 align="center">Arzaba Theme</h1>
 
@@ -14,14 +14,12 @@ If you enjoy it, you can support it by reporting issues, sending a feature reque
 
 <p align="center">
   <img src="https://github.com/user-attachments/assets/781dcac6-b06f-43aa-8f7e-bd688a0b518a" 
-       width="750" 
        style="border-radius:12px; box-shadow:0 4px 12px rgba(0,0,0,0.2);" 
        alt="Preview 1">
 </p>
 
 <p align="center">
   <img src="https://github.com/user-attachments/assets/e0b8408c-e48f-4162-8b45-44543f64e1e6" 
-       width="750" 
        style="border-radius:12px; box-shadow:0 4px 12px rgba(0,0,0,0.2);" 
        alt="Preview 2">
 </p>
@@ -34,14 +32,12 @@ Using the <a href="https://github.com/mgmeyers/obsidian-style-settings">Styles S
 
 <p align="center">
   <img src="https://github.com/user-attachments/assets/90e59a63-3ee1-417b-bf10-4c84567f7c7c" 
-       width="750" 
        style="border-radius:12px; box-shadow:0 4px 12px rgba(0,0,0,0.2);" 
        alt="Wiki 1">
 </p>
 
 <p align="center">
   <img src="https://github.com/user-attachments/assets/5ee28367-f5f2-4183-a604-64ec6880b061" 
-       width="750" 
        style="border-radius:12px; box-shadow:0 4px 12px rgba(0,0,0,0.2);" 
        alt="Wiki 2">
 </p>
@@ -49,15 +45,13 @@ Using the <a href="https://github.com/mgmeyers/obsidian-style-settings">Styles S
 ## Past
 
 <p align="center">
-  <img src="https://github.com/user-attachments/assets/86470ade-1243-4730-814c-e339bcf3c431" 
-       width="750" 
+  <img src="https://github.com/user-attachments/assets/86470ade-1243-4730-814c-e339bcf3c431"  
        style="border-radius:12px; box-shadow:0 4px 12px rgba(0,0,0,0.2);" 
        alt="Past 1">
 </p>
 
 <p align="center">
   <img src="https://github.com/user-attachments/assets/092982d0-70a1-4738-aee8-27d7b4bf759f" 
-       width="750" 
        style="border-radius:12px; box-shadow:0 4px 12px rgba(0,0,0,0.2);" 
        alt="Past 2">
 </p>
@@ -68,14 +62,12 @@ Using the <a href="https://github.com/mgmeyers/obsidian-style-settings">Styles S
 
 <p align="center">
   <img src="https://github.com/user-attachments/assets/7ab28518-50dd-4d39-89ed-3a112dd23081" 
-       width="750" 
        style="border-radius:12px; box-shadow:0 4px 12px rgba(0,0,0,0.2);" 
        alt="Black and White 2">
 </p>
 
 <p align="center">
   <img src="https://github.com/user-attachments/assets/8023f59a-dde0-4609-b40d-f7fbb7838f09" 
-       width="750" 
        style="border-radius:12px; box-shadow:0 4px 12px rgba(0,0,0,0.2);" 
        alt="Black and White 1">
 </p>
@@ -86,14 +78,12 @@ Using the <a href="https://github.com/mgmeyers/obsidian-style-settings">Styles S
 
 <p align="center">
   <img src="https://github.com/user-attachments/assets/497a75f9-8e16-48fb-88a4-3359f1ae54a1" 
-       width="750" 
        style="border-radius:12px; box-shadow:0 4px 12px rgba(0,0,0,0.2);" 
        alt="Retro 2">
 </p>
 
 <p align="center">
   <img src="https://github.com/user-attachments/assets/1e58d82e-bba9-43b5-8c58-ffe9eafec6eb" 
-       width="750" 
        style="border-radius:12px; box-shadow:0 4px 12px rgba(0,0,0,0.2);" 
        alt="Retro 1">
 </p>
@@ -102,14 +92,12 @@ Using the <a href="https://github.com/mgmeyers/obsidian-style-settings">Styles S
 
 <p align="center">
   <img src="https://github.com/user-attachments/assets/b7016b89-9ffa-45a8-bb49-e07379cdcf55" 
-       width="750" 
        style="border-radius:12px; box-shadow:0 4px 12px rgba(0,0,0,0.2);" 
        alt="Ivy 1">
 </p>
 
 <p align="center">
   <img src="https://github.com/user-attachments/assets/7932b825-1e62-4c8a-8b5e-04e2fc426ceb" 
-       width="750" 
        style="border-radius:12px; box-shadow:0 4px 12px rgba(0,0,0,0.2);" 
        alt="Ivy 2">
 </p>
@@ -117,15 +105,13 @@ Using the <a href="https://github.com/mgmeyers/obsidian-style-settings">Styles S
 ## Future
 
 <p align="center">
-  <img src="https://github.com/user-attachments/assets/92a38ad9-6f51-490f-9d96-1518a9733336" 
-       width="750" 
+  <img src="https://github.com/user-attachments/assets/92a38ad9-6f51-490f-9d96-1518a9733336"  
        style="border-radius:12px; box-shadow:0 4px 12px rgba(0,0,0,0.2);" 
        alt="Future 1">
 </p>
 
 <p align="center">
   <img src="https://github.com/user-attachments/assets/0ca80bb5-f35b-4882-a98c-3dcb0ab1ff80" 
-       width="750" 
        style="border-radius:12px; box-shadow:0 4px 12px rgba(0,0,0,0.2);" 
        alt="Future 2">
 </p>
@@ -137,7 +123,6 @@ I highly recommend checking out the [wiki of this repo](https://github.com/Dario
 
 # 🚧 Roadmap
 
-- [ ] Fix the small ui font error
 - [ ] Optimize the CSS fonts
 - [ ] Optimize for mobile
 - [ ] Incorporate certain elements like callouts, checkboxes
@@ -146,6 +131,16 @@ I highly recommend checking out the [wiki of this repo](https://github.com/Dario
 - [ ] Add more designs
 - [ ] Create my own typeface
 - [ ] Add easter eggs
+
+# 🛠️ Development
+
+The source lives in `src/` as SCSS partials (one file per design, plus base variables, components and fonts). `theme.css` is the compiled output that Obsidian loads, so edit `src/` and rebuild instead of editing `theme.css` directly.
+
+```bash
+npm install      # once
+npm run build    # compile src/theme.scss -> theme.css
+npm run dev      # rebuild on every save
+```
 
 # 🩵 Credits
 

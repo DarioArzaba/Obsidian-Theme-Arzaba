@@ -1,0 +1,302 @@
+.arzaba-past.theme-light,
+.arzaba-past.theme-dark {
+	--font-text-theme: "Gentium Obsidian", sans-serif;
+	--font-interface-theme: "EB Garamond Obsidian", sans-serif;
+	--font-monospace-theme: "Gentium Obsidian", monospace;
+	--inline-title-font: "EB Garamond Obsidian", serif;
+	--h1-font: "EB Garamond Obsidian", serif;
+	--h2-font: "EB Garamond Obsidian", serif;
+	--h3-font: "VTEB Garamond323 Obsidian", serif;
+	--h4-font: "EB Garamond Obsidian", serif;
+	--h5-font: "EB Garamond Obsidian", serif;
+	--h6-font: "EB Garamond Obsidian", serif;
+
+
+	/*Typography*/
+	--font-text-size: 24px;
+	--font-smallest: 0.75em;
+	--line-height-normal: 1.65;
+	--line-height-tight: 1.5;
+	--font-ui-smaller: 16px;
+	--font-ui-small: 19px;
+	--font-ui-medium: 22px;
+	--font-ui-larger: 24px;
+
+
+	/* Headers */
+	--inline-title-line-height: 1.61;
+	--inline-title-size: 2em;
+	--h1-size: 1.9em;
+	--h2-size: 1.75em;
+	--h3-size: 1.61em;
+	--h4-size: 1.45em;
+	--h5-size: 1.33em;
+	--h6-size: 1.23em;
+	--h1-weight: 200;
+	--h2-weight: 200;
+	--h3-weight: 200;
+	--h4-weight: 200;
+	--h5-weight: 200;
+	--h6-weight: 200;
+	--file-header-font-size: 0.8rem;
+	--file-header-font-weight: 100;
+	--file-header-border: none;
+	--file-header-justify: center;
+
+	/* Other */
+	--file-line-width: 1100px;
+	--tag-radius: 4px;
+	--button-radius: 6px;
+
+	/* Code */
+	--code-size: 0.9em;
+	--code-radius: 12px;
+
+	/* Checkbox */
+	--checklist-done-decoration: line-through;
+
+	/* Tabs */
+	--tab-curve: 12px;
+	--tab-radius: 12px;
+	--tab-radius-active: 4px;
+
+	/* Metadata */
+	--metadata-property-radius: 12px;
+	--metadata-property-radius-hover: 12px;
+	--metadata-property-radius-focus: 12px;
+
+	/* Indentation */
+	--indentation-guide-width-active: 1px;
+
+	/* Prompt (Command Palette) */
+	--prompt-input-height: 50px;
+	--prompt-border-width: 0px;
+
+	/* Modal */
+	--modal-radius: 12px;
+	--modal-border-width: 0px;
+
+}
+
+.arzaba-past.theme-light {
+	--background-primary: #f6f1e7;
+	--background-primary-alt: #efe6d9;
+	--background-secondary: #e6dccb;
+	--background-secondary-alt: #ded2bd;
+	--background-modifier-hover: #ffe9c5;
+	--background-modifier-active-hover: #b39566;
+	--background-modifier-border: #b39c7c;
+	--background-modifier-border-hover: #9d8565;
+	--background-modifier-border-focus: #9d8565;
+	--background-modifier-form-field: #f2e8da;
+	--interactive-normal: #d2ae94;
+	--interactive-hover: #b79780;
+	--interactive-accent: #957556;
+	--interactive-accent-hover: #785e44;
+	--caret-color: #421b00;
+	--bold-color: #613e2e;
+	--italic-color: #8b4d0e;
+	--text-highlight-bg: #ecd7bb;
+	--text-normal: #1f1c19;
+	--text-muted: #5e5346;
+	--text-faint: #8c8176;
+	--text-on-accent: #ffeed8;
+	--text-accent: #8a5d3a;
+	--text-accent-hover: #a46f49;
+	--text-selection: #cdbba7;
+	--inline-title-color: #462207;
+	--h1-color: #2b1c13;
+	--h2-color: #553a27;
+	--h3-color: #62432f;
+	--h4-color: #72533d;
+	--h5-color: #8f6e58;
+	--h6-color: #a48a70;
+	--hr-color: #6a3700;
+	--link-color: #7a4f2c;
+	--link-color-hover: #a0643d;
+	--link-unresolved-color: #a27d6b;
+	--link-unresolved-decoration-color: #b07a60;
+	--link-external-color: #916549;
+	--link-external-color-hover: #704b31;
+	--list-marker-color: #7c5c40;
+	--list-marker-color-hover: #5f4229;
+	--list-marker-color-collapsed: #9b7c58;
+	--blockquote-background-color: #f2e9dc;
+	--blockquote-border-color: #b38363;
+	--blockquote-color: #3a2f24;
+	--code-background: #ede3d6;
+	--code-normal: #5c4c3b;
+	--code-comment: #9a8c79;
+	--code-function: #7c5d3d;
+	--code-important: #8c643e;
+	--code-keyword: #5e4229;
+	--code-operator: #6b4c33;
+	--code-property: #9a7652;
+	--code-punctuation: #7a6652;
+	--code-string: #a86f45;
+	--code-tag: #6f4c33;
+	--code-value: #5c4c3b;
+	--checkbox-color: #8c5e3c;
+	--checkbox-color-hover: #b38363;
+	--checklist-done-color: #a69a8c;
+	--table-header-background: #e9decf;
+	--table-header-color: #2e2a25;
+	--table-border-color: #bca98f;
+	--table-header-border-color: #bca98f;
+	--table-header-background-hover: #ded2bd;
+	--table-row-background-hover: #f2e8da;
+	--table-row-alt-background-hover: #ede3d6;
+	--table-selection-border-color: #9f7d5c;
+	--table-drag-handle-background-active: #b38363;
+	--table-drag-handle-color: #6b3f2a;
+	--table-drag-handle-color-active: #8c5e3c;
+	--table-add-button-border-color: #b39c7c;
+	--tab-background-active: #f6f1e7;
+	--tab-text-color: #7a6652;
+	--tab-text-color-active: #5c4c3b;
+	--tab-text-color-focused: #6f4c33;
+	--tab-text-color-focused-active: #4a2f1a;
+	--tab-text-color-focused-highlighted: #8a5d3a;
+	--tab-text-color-focused-active-current: #2d1e12;
+	--tab-container-background: #e6dccb;
+	--tab-divider-color: #b39c7c;
+	--tab-outline-color: #9d8565;
+	--nav-item-color: #2e2a25;
+	--nav-item-color-hover: #3a2f24;
+	--nav-item-color-active: #582710;
+	--nav-item-background-hover: #decdb3;
+	--nav-item-background-active: #d8c3a3;
+	--nav-indentation-guide-color: #b39c7c;
+	--nav-collapse-icon-color: #7e5933;
+	--icon-color: #6b3f2a;
+	--icon-color-hover: #a46f49;
+	--icon-color-focused: #8c5e3c;
+	--graph-node: #7a4f2c;
+	--graph-line: #b39c7c;
+	--graph-node-unresolved: #b07a60;
+	--graph-node-focused: #8c5e3c;
+	--graph-node-tag: #a85b21;
+	--graph-node-attachment: #b19f77;
+	--prompt-border-color: #b39c7c;
+	--modal-border-color: #7c5d3d;
+	--slider-thumb-border-color: #a67858;
+	--slider-track-background: #dac9b2;
+	--tag-background-hover: #e6dccb;
+	--search-clear-button-color: #6b3f2a;
+	--metadata-property-background: #efe6d9;
+	--indentation-guide-color: #c1b095;
+	--indentation-guide-color-active: #975300;
+
+}
+
+.arzaba-past.theme-dark {
+	--background-primary: #1a1410;
+	--background-primary-alt: #211a15;
+	--background-secondary: #2a211c;
+	--background-secondary-alt: #332820;
+	--background-modifier-hover: #3a2c1f;
+	--background-modifier-active-hover: #5a4027;
+	--background-modifier-border: #5e4a38;
+	--background-modifier-border-hover: #7a6249;
+	--background-modifier-border-focus: #7a6249;
+	--background-modifier-form-field: #2d241d;
+	--interactive-normal: #7c5f4a;
+	--interactive-hover: #9b7a62;
+	--interactive-accent: #a67858;
+	--interactive-accent-hover: #c18d67;
+	--caret-color: #ffddb8;
+	--bold-color: #e6c7a9;
+	--italic-color: #f1b16e;
+	--text-highlight-bg: #4d3b2c;
+	--text-normal: #e8dfd6;
+	--text-muted: #b3a693;
+	--text-faint: #8f857a;
+	--text-on-accent: #1c130c;
+	--text-accent: #d9a679;
+	--text-accent-hover: #f0b987;
+	--text-selection: #5a4937;
+	--inline-title-color: #eac093;
+	--h1-color: #f5d3b1;
+	--h2-color: #d8b38c;
+	--h3-color: #caa077;
+	--h4-color: #b28b67;
+	--h5-color: #9c7555;
+	--h6-color: #846043;
+	--hr-color: #885022;
+	--link-color: #e0a86e;
+	--link-color-hover: #ffbe80;
+	--link-unresolved-color: #b8967d;
+	--link-unresolved-decoration-color: #c38e6e;
+	--link-external-color: #d6a073;
+	--link-external-color-hover: #f0b987;
+	--list-marker-color: #d0a678;
+	--list-marker-color-hover: #b98c59;
+	--list-marker-color-collapsed: #a3784c;
+	--blockquote-background-color: #261e17;
+	--blockquote-border-color: #7a4f32;
+	--blockquote-color: #e8d6c2;
+	--code-background: #1f1915;
+	--code-normal: #d0bfa8;
+	--code-comment: #8c7b69;
+	--code-function: #c29772;
+	--code-important: #e0a679;
+	--code-keyword: #d6a073;
+	--code-operator: #b68961;
+	--code-property: #cfa67f;
+	--code-punctuation: #9e8b78;
+	--code-string: #e3a673;
+	--code-tag: #c58c63;
+	--code-value: #ccb193;
+	--checkbox-color: #d9a679;
+	--checkbox-color-hover: #f0b987;
+	--checklist-done-color: #7a6e61;
+	--table-header-background: #2a211c;
+	--table-header-color: #e8dfd6;
+	--table-border-color: #5e4a38;
+	--table-header-border-color: #7a6249;
+	--table-header-background-hover: #3a2c1f;
+	--table-row-background-hover: #2d241d;
+	--table-row-alt-background-hover: #332820;
+	--table-selection-border-color: #9f7d5c;
+	--table-drag-handle-background-active: #7a4f32;
+	--table-drag-handle-color: #d9a679;
+	--table-drag-handle-color-active: #f0b987;
+	--table-add-button-border-color: #5e4a38;
+	--tab-background-active: #1a1410;
+	--tab-text-color: #b3a693;
+	--tab-text-color-active: #e8dfd6;
+	--tab-text-color-focused: #d9a679;
+	--tab-text-color-focused-active: #f0b987;
+	--tab-text-color-focused-highlighted: #ffbe80;
+	--tab-text-color-focused-active-current: #ffd9b3;
+	--tab-container-background: #211a15;
+	--tab-divider-color: #5e4a38;
+	--tab-outline-color: #7a6249;
+	--nav-item-color: #e8dfd6;
+	--nav-item-color-hover: #f0e4d6;
+	--nav-item-color-active: #ffd9b3;
+	--nav-item-background-hover: #3a2c1f;
+	--nav-item-background-active: #4d3b2c;
+	--nav-indentation-guide-color: #5e4a38;
+	--nav-collapse-icon-color: #d9a679;
+	--icon-color: #c58c63;
+	--icon-color-hover: #f0b987;
+	--icon-color-focused: #ffbe80;
+	--graph-node: #d9a679;
+	--graph-line: #5e4a38;
+	--graph-node-unresolved: #c38e6e;
+	--graph-node-focused: #f0b987;
+	--graph-node-tag: #e09156;
+	--graph-node-attachment: #a38d6f;
+	--prompt-border-color: #7a6249;
+	--modal-border-color: #7a4f32;
+	--slider-thumb-border-color: #cfa67f;
+	--slider-track-background: #3a2c1f;
+	--tag-background-hover: #2a211c;
+	--search-clear-button-color: #d9a679;
+	--metadata-property-background: #211a15;
+	--indentation-guide-color: #5e4a38;
+	--indentation-guide-color-active: #e09156;
+
+}
+
